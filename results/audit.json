@@ -1,0 +1,24 @@
+{
+  "source": "NYC DOHMH Restaurant Inspection Results (NYC Open Data 43nn-pn8j), 2026-12-16",
+  "listings_in_snapshot": 31483,
+  "active_restaurants": 29902,
+  "not_yet_inspected_new": 3934,
+  "chain_locations_routed_to_enterprise": 6306,
+  "simulated_share_live_on_platform": 0.722,
+  "smb_prospects": 7894,
+  "prospects_contacted_before": 2763,
+  "call_list_accounts": 5131,
+  "call_list_by_borough": {
+    "Brooklyn": 1571,
+    "Manhattan": 1479,
+    "Queens": 1261,
+    "Bronx": 506,
+    "Staten Island": 314
+  },
+  "top_500_by_borough": {
+    "Manhattan": 485,
+    "Queens": 15
+  },
+  "top_500_newly_opened_share": 0.524,
+  "call_list_newly_opened_share": 0.2639
+}

@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: nyc_restaurants
+        description: >
+          NYC DOHMH restaurant inspection results (NYC Open Data, dataset 43nn-pn8j),
+          aggregated to one row per restaurant permit (CAMIS) on 2026-12-16. Real data.
+        columns:
+          - name: camis
+            tests: [not_null]
+      - name: platform_status
+        description: SIMULATED. Whether each restaurant is already on the delivery platform.
+      - name: outreach_history
+        description: >
+          SIMULATED. Prospects contacted in a prior period, whether they signed,
+          and weekly orders after signing.
+      - name: prospect_scores
+        description: Model outputs written by score.py.

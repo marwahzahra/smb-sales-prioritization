@@ -1,0 +1,8 @@
+build/
+dbt/target/
+dbt/logs/
+logs/
+.venv/
+__pycache__/
+build_log.txt
+.user.yml

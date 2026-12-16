@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: stg_restaurants
+    columns:
+      - name: camis
+        tests: [unique, not_null]
+      - name: borough
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Manhattan', 'Brooklyn', 'Queens', 'Bronx', 'Staten Island']
+  - name: int_restaurant_base
+    columns:
+      - name: camis
+        tests: [unique, not_null]
+  - name: int_merchant_features
+    columns:
+      - name: camis
+        tests: [unique, not_null]
+      - name: delivery_affinity
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['high', 'medium', 'low']
+      - name: zip_platform_share
+        tests: [not_null]
+  - name: fct_prospects
+    columns:
+      - name: camis
+        tests: [unique, not_null]
+  - name: mart_call_list
+    columns:
+      - name: call_rank
+        tests: [unique, not_null]
+      - name: camis
+        tests: [unique, not_null]
+      - name: p_sign
+        tests: [not_null]

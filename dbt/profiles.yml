@@ -1,0 +1,7 @@
+smb_prioritization:
+  target: local
+  outputs:
+    local:
+      type: duckdb
+      path: "{{ env_var('SMB_DB', '../build/warehouse.duckdb') }}"
+      threads: 2

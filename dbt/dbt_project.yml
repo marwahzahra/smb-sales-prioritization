@@ -1,0 +1,26 @@
+name: smb_prioritization
+version: "1.0.0"
+config-version: 2
+profile: smb_prioritization
+
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target"]
+
+vars:
+  snapshot_date: "2026-12-16"
+  active_since: "2024-12-16"   # inspected within 24 months of the snapshot
+  chain_min_locations: 3       # a name at 3+ NYC locations goes to the mid-market/enterprise team
+
+models:
+  smb_prioritization:
+    staging:
+      +materialized: view
+    intermediate:
+      +materialized: table
+    marts:
+      +materialized: table
+
+flags:
+  send_anonymous_usage_stats: false

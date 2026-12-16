@@ -1,0 +1,113 @@
+{
+  "checks": [
+    {
+      "check": "snapshot sha256",
+      "recomputed": "f48f7a0d8aa2f995a3953fffb231b906c4b333204702a8980bfaba49e6636121",
+      "reported": "f48f7a0d8aa2f995a3953fffb231b906c4b333204702a8980bfaba49e6636121",
+      "ok": true
+    },
+    {
+      "check": "listings in snapshot",
+      "recomputed": 31483,
+      "reported": 31483,
+      "ok": true
+    },
+    {
+      "check": "active restaurants",
+      "recomputed": 29902,
+      "reported": 29902,
+      "ok": true
+    },
+    {
+      "check": "not yet inspected (new)",
+      "recomputed": 3934,
+      "reported": 3934,
+      "ok": true
+    },
+    {
+      "check": "chain locations",
+      "recomputed": 6306,
+      "reported": 6306,
+      "ok": true
+    },
+    {
+      "check": "SMB prospects",
+      "recomputed": 7894,
+      "reported": 7894,
+      "ok": true
+    },
+    {
+      "check": "past sign rate",
+      "recomputed": 0.1694,
+      "reported": 0.1694,
+      "ok": true
+    },
+    {
+      "check": "holdout AUC",
+      "recomputed": 0.6723,
+      "reported": 0.6723,
+      "ok": true
+    },
+    {
+      "check": "top 10% capture",
+      "recomputed": 0.2584,
+      "reported": 0.2584,
+      "ok": true
+    },
+    {
+      "check": "top 20% capture",
+      "recomputed": 0.3912,
+      "reported": 0.3912,
+      "ok": true
+    },
+    {
+      "check": "top 30% capture",
+      "recomputed": 0.5623,
+      "reported": 0.5623,
+      "ok": true
+    },
+    {
+      "check": "call list accounts",
+      "recomputed": 5131,
+      "reported": 5131,
+      "ok": true
+    },
+    {
+      "check": "call list unique merchants",
+      "recomputed": 5131,
+      "reported": 5131,
+      "ok": true
+    },
+    {
+      "check": "call list excludes live, chain and contacted",
+      "recomputed": 0,
+      "reported": 0,
+      "ok": true
+    },
+    {
+      "check": "reps_to_cover_50pct_of_expected_orders",
+      "recomputed": 9,
+      "reported": 9,
+      "ok": true
+    },
+    {
+      "check": "reps_to_cover_80pct_of_expected_orders",
+      "recomputed": 21,
+      "reported": 21,
+      "ok": true
+    },
+    {
+      "check": "MDE uses the whole arm",
+      "recomputed": 961,
+      "reported": 960,
+      "ok": true
+    },
+    {
+      "check": "design effect",
+      "recomputed": 3.38,
+      "reported": 3.38,
+      "ok": true
+    }
+  ],
+  "failed": 0
+}

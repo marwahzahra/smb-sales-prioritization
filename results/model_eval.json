@@ -1,0 +1,98 @@
+{
+  "past_outreach_accounts": 2763,
+  "past_sign_rate": 0.1694,
+  "holdout_accounts": 829,
+  "holdout_auc_sign": 0.6723,
+  "holdout_share_of_realized_orders_captured": {
+    "top_10pct": 0.2584,
+    "top_20pct": 0.3912,
+    "top_30pct": 0.5623
+  },
+  "holdout_by_decile": [
+    {
+      "decile": 1,
+      "accounts": 83,
+      "sign_rate": 0.3253,
+      "predicted_sign_rate": 0.3649,
+      "realized_orders_per_account": 15.8289
+    },
+    {
+      "decile": 2,
+      "accounts": 83,
+      "sign_rate": 0.1928,
+      "predicted_sign_rate": 0.2786,
+      "realized_orders_per_account": 8.1373
+    },
+    {
+      "decile": 3,
+      "accounts": 83,
+      "sign_rate": 0.253,
+      "predicted_sign_rate": 0.2357,
+      "realized_orders_per_account": 10.4807
+    },
+    {
+      "decile": 4,
+      "accounts": 83,
+      "sign_rate": 0.2289,
+      "predicted_sign_rate": 0.1944,
+      "realized_orders_per_account": 7.6506
+    },
+    {
+      "decile": 5,
+      "accounts": 83,
+      "sign_rate": 0.2289,
+      "predicted_sign_rate": 0.1688,
+      "realized_orders_per_account": 6.7361
+    },
+    {
+      "decile": 6,
+      "accounts": 83,
+      "sign_rate": 0.1566,
+      "predicted_sign_rate": 0.1436,
+      "realized_orders_per_account": 5.2819
+    },
+    {
+      "decile": 7,
+      "accounts": 83,
+      "sign_rate": 0.1446,
+      "predicted_sign_rate": 0.1224,
+      "realized_orders_per_account": 4.3952
+    },
+    {
+      "decile": 8,
+      "accounts": 83,
+      "sign_rate": 0.0602,
+      "predicted_sign_rate": 0.1054,
+      "realized_orders_per_account": 1.5349
+    },
+    {
+      "decile": 9,
+      "accounts": 83,
+      "sign_rate": 0.0482,
+      "predicted_sign_rate": 0.0867,
+      "realized_orders_per_account": 0.659
+    },
+    {
+      "decile": 10,
+      "accounts": 82,
+      "sign_rate": 0.0488,
+      "predicted_sign_rate": 0.0574,
+      "realized_orders_per_account": 0.5622
+    }
+  ],
+  "sign_model_coefficients": {
+    "affinity_high": 0.938,
+    "affinity_medium": 0.108,
+    "density_500m": 0.43,
+    "newly_opened": 0.664,
+    "zip_platform_share": 1.161,
+    "manhattan": -0.077,
+    "brooklyn": -0.432,
+    "queens": -0.244,
+    "bronx": -0.385
+  },
+  "uncontacted_prospects_scored": 5131,
+  "rep_accounts_per_quarter_assumption": 120,
+  "reps_to_cover_50pct_of_expected_orders": 9,
+  "reps_to_cover_80pct_of_expected_orders": 21
+}

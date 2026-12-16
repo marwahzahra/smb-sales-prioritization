@@ -1,0 +1,35 @@
+{
+  "baseline_sign_rate_current_way": 0.1694,
+  "design": {
+    "randomization_unit": "sales rep",
+    "accounts_per_rep_per_quarter": 120,
+    "assumed_intra_rep_correlation": 0.02,
+    "design_effect": 3.38,
+    "alpha_two_sided": 0.05,
+    "power": 0.8,
+    "reps_per_arm": 8,
+    "accounts_per_arm": 960,
+    "predicted_treatment_sign_rate": 0.2681,
+    "predicted_lift_pp": 9.87,
+    "minimum_detectable_treatment_sign_rate": 0.2662,
+    "minimum_detectable_lift_pp": 9.68,
+    "accounts_needed_per_arm_for_predicted_lift": 927,
+    "power_at_predicted_lift_rep_randomized": 0.814,
+    "power_at_predicted_lift_if_accounts_randomized_within_reps": 1.0,
+    "duration": "one quarter"
+  },
+  "simulated_readout": {
+    "note": "Outcomes drawn from simulated ground truth. Illustrates how to read the test.",
+    "treatment_sign_rate": 0.2365,
+    "control_sign_rate": 0.1365,
+    "difference_pp": 10.0,
+    "ci95_pp": [
+      3.65,
+      16.35
+    ],
+    "treatment_signed_merchants": 227,
+    "control_signed_merchants": 131,
+    "weekly_orders_added_per_rep_treatment": 1268.8,
+    "weekly_orders_added_per_rep_control": 553.8
+  }
+}
