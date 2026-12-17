@@ -1,6 +1,6 @@
 # Which small restaurants should a delivery sales team call first?
 
-*Built by Marwah Al Zahra with AI coding assistance.*
+*Built by Marwah Al Zahra.*
 
 **Working a ranked call list, 9 reps reach half of the expected new weekly orders. Working the same accounts unranked takes about 21.** The list covers 5,131 real New York City restaurants that are independent, active and modelled as not yet on a delivery platform. Each is scored by expected weekly orders: the chance it signs multiplied by the orders it would bring. A one-quarter test with 8 reps per arm can detect the lift the model predicts, with 81% power.
 
